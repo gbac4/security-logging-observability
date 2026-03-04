@@ -1,0 +1,9 @@
+# Ignore generated log files
+logs.jsonl
+*.jsonl
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
